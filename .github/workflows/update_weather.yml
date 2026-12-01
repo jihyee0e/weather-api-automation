@@ -3,7 +3,7 @@ name: Update Weather in README
 
 on:
   schedule:
-    - cron: "0 6 * * *"  # 매일 오후 3시 (한국 시간)
+    - cron: "0 6 * * *"
   workflow_dispatch:
 
 permissions:
